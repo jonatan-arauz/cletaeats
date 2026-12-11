@@ -81,7 +81,7 @@ exit                       # volver a entrar para que tome el grupo docker
 
 ```bash
 ssh -i ~/.ssh/cletaeats.key ubuntu@IP_PUBLICA
-git clone -b feature/v2-realista https://github.com/MementoMoriX29/cletaeats.git
+git clone -b feature/v2-realista https://github.com/jonatan-arauz/cletaeats.git
 cd cletaeats
 cp deploy/env.example .env
 nano .env

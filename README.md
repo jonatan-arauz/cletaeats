@@ -6,14 +6,14 @@
 
 **App de delivery de comida para Heredia, Costa Rica: clientes, restaurantes, repartidores (bici, scooter o moto) y soporte, con los pedidos y la ubicación del repartidor en tiempo real.**
 
-[![CI](https://github.com/MementoMoriX29/cletaeats/actions/workflows/ci.yml/badge.svg)](https://github.com/MementoMoriX29/cletaeats/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/MementoMoriX29/cletaeats/actions/workflows/codeql.yml/badge.svg)](https://github.com/MementoMoriX29/cletaeats/actions/workflows/codeql.yml)
+[![CI](https://github.com/jonatan-arauz/cletaeats/actions/workflows/ci.yml/badge.svg)](https://github.com/jonatan-arauz/cletaeats/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/jonatan-arauz/cletaeats/actions/workflows/codeql.yml/badge.svg)](https://github.com/jonatan-arauz/cletaeats/actions/workflows/codeql.yml)
 ![Node](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
 
-**[Probala en línea](https://cletaeats.duckdns.org)** · **[Descargá la app Android](https://github.com/MementoMoriX29/cletaeats/releases/latest)** · **[Leé el paper (PDF)](docs/paper/cletaeats_paper.pdf)**
+**[Probala en línea](https://cletaeats.duckdns.org)** · **[Descargá la app Android](https://github.com/jonatan-arauz/cletaeats/releases/latest)** · **[Leé el paper (PDF)](docs/paper/cletaeats_paper.pdf)**
 
 </div>
 
